@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/boj-build.yml':
-        - 'step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c'
+        - 'step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
     '.github/workflows/cargo-audit.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
     '.github/workflows/casket-pages.yml':
@@ -183,9 +183,9 @@ dependencies:
         commit: 'sha1-28959ce8df70de7be546dd1250a005dd32156697'
         owner_id: 18365890
         repo_id: 220359305
-    'step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c':
-        ref: 'v2.23.0'
-        commit: 'sha1-aebdcf6156ab6691adf63218240e476564a1ed4c'
+    'step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab':
+        ref: 'v2.24.0'
+        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
         owner_id: 88700172
         repo_id: 422287306
     'swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0':
